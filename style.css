@@ -1,0 +1,286 @@
+/* ESTILOS GENERALES */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f2f5f8;
+    color: #243042;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1100px;
+}
+
+/* ENCABEZADO PRINCIPAL */
+
+header {
+    background-color: #173c32;
+    color: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* SECCIONES */
+
+section {
+    scroll-margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+.navbar {
+    border-radius: 12px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.presentacion h3,
+.presentacion h4,
+.presentacion h5,
+.presentacion h6 {
+    margin-top: 18px;
+}
+
+/* CARRUSEL DE IMÁGENES */
+
+.carousel {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    height: 430px;
+    object-fit: cover;
+}
+
+.carousel-item img.poster {
+    object-fit: contain;
+    background-color: #151515;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* TARJETAS */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+    height: 240px;
+    object-fit: cover;
+}
+
+.card-img-top.poster {
+    object-fit: contain;
+    background-color: #151515;
+    height: 320px;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-header {
+    background-color: #173c32;
+    color: white;
+    padding: 15px 25px;
+}
+
+/* TABLAS */
+
+.table-responsive {
+    border-radius: 12px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    border-top: 1px solid #ccd3da;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 576px) {
+    header {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .carousel-item img {
+        height: 320px;
+    }
+
+    .carousel-caption {
+        right: 8%;
+        left: 8%;
+    }
+}
+
+/* =========== GALERÍA INTERACTIVA =========== */
+
+/* Chicos, esta clase dará el mismo tamaño
+a las imágenes que agreguemos desde JavaScript. */
+
+.imagen-galeria {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    margin: 0;
+    border-radius: 12px; /* Redondea las esquinas */
+    transition: 0.3s; /* Suaviza la animación */
+}
+
+/* Hover modifica la apariencia de la imagen
+cuando pasamos el cursor sobre ella. */
+
+.imagen-galeria:hover {
+    transform: scale(1.03);
+}
+
+
+/* =========== TIENDA DE JOAKO =========== */
+
+/* Seleccionamos la tarjeta de nuestro producto
+mediante su identificador. */
+
+#tarjetaProducto {
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+/* translateY desplaza ligeramente la tarjeta
+hacia arriba cuando pasamos el cursor. */
+
+#tarjetaProducto:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========== CARRITO DE COMPRAS =========== */
+
+/* Agregamos una separación entre los productos
+que aparecen dentro de nuestra lista. */
+
+#listaCarrito li {
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+
+/* =========== ENCABEZADO PRINCIPAL =========== */
+
+/* Chicos, modificamos únicamente el h1
+que se encuentra dentro del header. */
+
+header h1 {
+    color: white;
+}
+
+
+/* =========== FOTOS DE TESTIMONIOS =========== */
+
+/* Todas las fotografías tendrán el mismo tamaño
+sin importar sus dimensiones originales. */
+
+.foto-testimonio {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+}
+
+
+/* =========== DISEÑO DEL CARRUSEL =========== */
+
+/* overflow: hidden evita que las imágenes
+sobresalgan de las esquinas redondeadas. */
+
+#carrusel {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* Eliminamos el margen de las imágenes
+que se encuentran dentro del carrusel. */
+
+#carrusel .carousel-item img {
+    margin: 0;
+}
+
+
+/* =========== NAVEGACIÓN SUAVE =========== */
+
+/* Chicos, scroll-behavior permite desplazarnos
+suavemente entre las secciones de nuestra página. */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========== REDES SOCIALES =========== */
+/* Chicos, seleccionamos todos los enlaces que se
+encuentran dentro de la clase redes-sociales */
+.redes-sociales a {
+    color: white; /* Color inicial de los iconos */
+    font-size: 28px; /* Tamaño de los iconos */
+    text-decoration: none; /* Elimina el subrayado */
+    transition: 0.3s; /* Hace que el cambio sea suave */
+}
+/* Hover permite cambiar la apariencia de un elemento
+cuando pasamos el cursor sobre él */
+/* Instagram */
+.instagram:hover {
+    color: #E1306C;
+}
+/* TikTok */
+.tiktok:hover {
+    color: #25F4EE;
+}
+/* Facebook */
+.facebook:hover {
+    color: #1877F2;
+}
+/* YouTube */
+.youtube:hover {
+    color: #FF0000;
+}
+/* WhatsApp */
+.whatsapp:hover {
+    color: #25D366;
+}
